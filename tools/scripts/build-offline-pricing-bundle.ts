@@ -28,7 +28,7 @@ import { resolve } from 'node:path'
 // ship unreviewed. The nightly re-pin (pricing-repin.sh) moves it to LiteLLM's
 // last commit before 00:00 UTC; its review (pricing-repin-review.mjs) holds a
 // change that drops a priced model or zeroes a rate for a person.
-const LITELLM_PRICES_SHA = '1ff582fc2be18890687f05a9973066e5fec17dab' // 2026-11-20
+const LITELLM_PRICES_SHA = '9cc1be4bd2f00b97f82b3fb3a7410e9981c4c6f8' // 2026-12-05
 const LITELLM_PRICES_URL = `https://raw.githubusercontent.com/BerriAI/litellm/${LITELLM_PRICES_SHA}/model_prices_and_context_window.json`
 
 const OUTPUT_PATH = resolve(
